@@ -44,3 +44,4 @@ TypeScript · React · TanStack Start · Tailwind CSS · Recharts · Vite · Fig
 - [ ] Estudar a emissão de notas fiscais
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="">
+
