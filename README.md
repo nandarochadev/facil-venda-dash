@@ -4,7 +4,7 @@
 
 Sistema de venda de produtos para lanchonetes e pequenos comércios
 
-🔗 [Acessar o sistema](https://facil-venda-dash.lovable.app) · 🎨 [Ver no Figma](https://www.figma.com/design/NiQZQdmLmlxHKb9qdCsfbZ/Sistema-de-Vendas?node-id=0-1&p=f&t=RiGxwzcpLG0oTINQ-0)
+🔗 [Acessar o sistema](https://facil-venda-dash.lovable.app) · 🎨 [Protótipo navegável no Figma](https://www.figma.com/proto/NiQZQdmLmlxHKb9qdCsfbZ/Sistema-de-Vendas?node-id=72-236&starting-point-node-id=28%3A2)
 
 </div>
 
@@ -16,7 +16,7 @@ Este projeto nasceu na matéria de **Prototipagem e Metodologia de Desenvolvimen
 
 ### 🧩 Process
 
-1. **Figma:** protótipo navegável com PDV, estoque e um exemplo de venda (adicionar café e chocolate e pagar)
+1. **Figma:** protótipo navegável com PDV, estoque e um exemplo de venda - Para testar: adicione o café e o chocolate à venda e finalize o pagamento
 2. **Lovable:** desenvolvimento com auxílio de IA, incluindo novas páginas: iFood, histórico, relatórios e configurações
 3. **Publicação:** sistema disponível na web
 
@@ -35,10 +35,6 @@ Os dados ficam salvos apenas no navegador.
 ### 🛠️ Tools
 
 TypeScript · React · TanStack Start · Tailwind CSS · Recharts · Vite · Figma · Lovable · Vercel
-
-### 🌱 What I learned
-
-Foi tudo muito novo, e o maior desafio foi colocar o projeto no GitHub e deixá-lo público. Aprendi como adicionar um sistema à plataforma, entendi etapas e burocracias da criação e tive novas ideias para resolver o problema.
 
 ### 🚀 Next steps
 
