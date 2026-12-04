@@ -34,7 +34,7 @@ Os dados ficam salvos apenas no navegador.
 
 ### 🛠️ Tools
 
-TypeScript · React · TanStack Start · Tailwind CSS · Recharts · Vite · Figma · Lovable · Vercel
+TypeScript · React · TanStack Start · Tailwind CSS · Recharts · Vite · Figma · Lovable
 
 ### 🚀 Next steps
 
